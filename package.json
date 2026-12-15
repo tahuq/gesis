@@ -1,0 +1,5 @@
+{
+  "name": "gesis",
+  "version": "0.1.0",
+  "description": "Meta viewport checks for HTML pages (typescript, single file, no dependencies)"
+}
